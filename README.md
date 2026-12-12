@@ -105,9 +105,11 @@ These challenges motivated continuous improvements to both the hardware configur
 - Programming Language: Arduino C/C++
 - Platform: Arduino Uno R4 WiFi
 
+## AI-Assisted Development
+
+AI tools were used to generate initial code implementations. The navigation logic, hardware-specific adjustments, debugging, and iterative improvements were developed and refined through hands-on testing.
+
 ## Acknowledgments
 
 This project was developed collaboratively by Team Data Dolphin as part of the ENES100 engineering design course at the University of Maryland.
 
-## AI-Assisted Development
-All initial code implementations were AI-generated and subsequently reviewed, modified, tested, and refined by me to meet the specific requirements of the OTV project.
