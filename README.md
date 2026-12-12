@@ -108,3 +108,6 @@ These challenges motivated continuous improvements to both the hardware configur
 ## Acknowledgments
 
 This project was developed collaboratively by Team Data Dolphin as part of the ENES100 engineering design course at the University of Maryland.
+
+## AI-Assisted Development
+All initial code implementations were AI-generated and subsequently reviewed, modified, tested, and refined by me to meet the specific requirements of the OTV project.
