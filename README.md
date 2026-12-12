@@ -1,6 +1,5 @@
 # ENES100_DataDolphin_OTV
 An Arduino-based autonomous Over-Terrain Vehicle (OTV) developed for ENES100 at the University of Maryland, featuring vision-based navigation, autonomous obstacle avoidance, magnetic detection, and integrated mission control.
-# Data Dolphin — Autonomous OTV
 
 ## Project Overview
 
@@ -24,17 +23,17 @@ The control system integrates vision-based localization, motor control, sensor f
 
 ## Hardware Components
 
-| Component | Function |
-|---|---|
-| Arduino Uno R4 WiFi | Main control system and wireless communication |
-| DC Geared Motors | Vehicle propulsion and steering |
-| Motor Drivers | Motor direction and speed control |
-| Rubber Wheels | Vehicle movement |
-| Ultrasonic Sensor | Obstacle detection |
-| Hall Effect Sensor | Magnetic detection |
-| Servo Motor | Mission elevator control |
-| ArUco Marker | Position and orientation tracking |
-| Battery | Power supply |
+Component and Function
+
+Arduino Uno R4 WiFi ：Main control system and wireless communication 
+DC Geared Motors ： Vehicle propulsion and steering 
+Motor Drivers ： Motor direction and speed control 
+Rubber Wheels ： Vehicle movement 
+Ultrasonic Sensor ： Obstacle detection 
+Hall Effect Sensor : Magnetic detection 
+Servo Motor : Mission elevator control 
+ArUco Marker : Position and orientation tracking 
+Battery : Power supply 
 
 ## Control System Architecture
 
